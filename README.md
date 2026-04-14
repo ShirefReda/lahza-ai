@@ -1,5 +1,15 @@
 # Lahza AI
 
+## Quick Install (Windows)
+
+```powershell
+irm https://raw.githubusercontent.com/ShirefReda/lahza-ai/main/install.ps1 | iex
+```
+
+That's it. Open a new terminal and type `cclai`.
+
+---
+
 > A single-file, self-updating Python launcher for Claude Code — rebranded with a blue theme and Lahza AI identity.
 
 ```
