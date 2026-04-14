@@ -31,8 +31,8 @@ import tempfile
 #  Version
 # ═══════════════════════════════════════════════════════════════
 VERSION = "1.0.0"
-UPDATE_URL = "https://raw.githubusercontent.com/imeee/lahza-ai/main/prodic.py"
-VERSION_URL = "https://raw.githubusercontent.com/imeee/lahza-ai/main/VERSION"
+UPDATE_URL = "https://raw.githubusercontent.com/ShirefReda/lahza-ai/main/prodic.py"
+VERSION_URL = "https://raw.githubusercontent.com/ShirefReda/lahza-ai/main/VERSION"
 
 
 # ═══════════════════════════════════════════════════════════════
